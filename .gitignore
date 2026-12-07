@@ -1,0 +1,94 @@
+# ---------------------------------------------
+# .NET build output
+# ---------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Ll]og/
+[Ll]ogs/
+*.log
+
+# Publish output
+publish/
+[Pp]ublish[Pp]rofiles/*.pubxml.user
+*.azurePubxml
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+# ---------------------------------------------
+# Local databases (SQLite dev DB is recreated by
+# `dotnet ef database update` + SeedData)
+# ---------------------------------------------
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# ---------------------------------------------
+# Secrets / local settings
+# ---------------------------------------------
+appsettings.*.local.json
+appsettings.Local.json
+*.env
+.env
+.env.*
+secrets.json
+
+# ---------------------------------------------
+# IDEs and editors
+# ---------------------------------------------
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.rsuser
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code: keep shared settings, ignore the rest
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+# ---------------------------------------------
+# OS files
+# ---------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
